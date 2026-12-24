@@ -55,6 +55,10 @@ systemctl start xochitl
 
 With no arguments it checks every ebook; pass document UUIDs to limit it. It recognizes EB Garamond, the default ebook font, by its letter widths and repairs only that font. The original PDF is kept in `/home/root/fix-ligature-text-backup/`, and the repaired PDF syncs to your other devices.
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/fix-ligature-text](https://support.scottlabs.io/p/fix-ligature-text).
+
 ## License
 
 Copyright (C) 2026 Mitchell Scott
